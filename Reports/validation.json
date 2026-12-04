@@ -1,0 +1,2536 @@
+{
+  "algorithm": "common-edge phase blends + macro modulation v2.0",
+  "source": "Powered by Poly Haven https://polyhaven.com",
+  "resolution": "4k",
+  "variants": 4,
+  "tile_m": 2,
+  "materials": [
+    {
+      "name": "Asphalt",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Asphalt_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Asphalt_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Asphalt_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Asphalt_V01\\Ground_Asphalt_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Asphalt_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Asphalt_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Asphalt_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Asphalt_V02\\Ground_Asphalt_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Asphalt_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Asphalt_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Asphalt_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Asphalt_V03\\Ground_Asphalt_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Asphalt_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Asphalt_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Asphalt_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Asphalt_V04\\Ground_Asphalt_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "asphalt_02",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "4ae49860c0323b7dc123b3e4e63d1d63b4bcd812ea70720f578e18f996556860",
+        "rough": "550e51ff3776f28ff04d562a2b4679842c946760e1a811ca33bfa9e47c5e2c75",
+        "normal": "ab7e53a881eed0fb97fd8b7940fb5e3d5396e76623f823c054710b2701de63ae"
+      },
+      "mode": "phase_blend",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.5954043865203857,
+        0.6260360479354858
+      ]
+    },
+    {
+      "name": "Concrete",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Concrete_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Concrete_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Concrete_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Concrete_V01\\Ground_Concrete_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Concrete_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Concrete_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Concrete_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Concrete_V02\\Ground_Concrete_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Concrete_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Concrete_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Concrete_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Concrete_V03\\Ground_Concrete_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Concrete_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Concrete_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Concrete_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Concrete_V04\\Ground_Concrete_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "concrete_floor",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "9a27f2c72bf4428fbbdef8cdd908b8b3dcb618464dc66bcd90995c7fef671306",
+        "rough": "af27cee8a3ffe492b11e65d670641f3c6dc49a008f9a4ea4d3f9d58404d0277f",
+        "normal": "a4404fc5771290b87b3f3dab8bc0bc2ec3e5b5a28be90d5e34f9c40bccf69007"
+      },
+      "mode": "phase_blend",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.8605260252952576,
+        0.8706727027893066
+      ]
+    },
+    {
+      "name": "Grass",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Grass_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Grass_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Grass_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Grass_V01\\Ground_Grass_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Grass_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Grass_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Grass_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Grass_V02\\Ground_Grass_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Grass_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Grass_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Grass_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Grass_V03\\Ground_Grass_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Grass_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Grass_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Grass_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Grass_V04\\Ground_Grass_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "aerial_grass_rock",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "719cffbc6f7cfec846cc2ba9610228dce5475cd2677f19f462bec6edc3e30ad9",
+        "rough": "69d54083ab1d6cb9d8a69e51bf9c372be277803d0b5449bbe1b0b66644d5ac50",
+        "normal": "219307ef4f5f729c5b2169c99a4651d339025785d043e2e1f5b25d156646ac80"
+      },
+      "mode": "phase_blend",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.8786652684211731,
+        0.8884461522102356
+      ]
+    },
+    {
+      "name": "Gravel",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Gravel_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Gravel_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Gravel_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Gravel_V01\\Ground_Gravel_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Gravel_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Gravel_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Gravel_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Gravel_V02\\Ground_Gravel_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Gravel_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Gravel_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Gravel_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Gravel_V03\\Ground_Gravel_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Gravel_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Gravel_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Gravel_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Gravel_V04\\Ground_Gravel_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "clean_pebbles",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "7e67b0051dbd67807c4820461f98267ed87741e0762e753bcb167be7eafce70e",
+        "rough": "85a47f6a2e6c04be74a6db8c3b7b9fb30bf3a82ed39b7cbd9b3f2211230aa50f",
+        "normal": "0e472bd227449870fe08f3d1bd11530110b0abe7159c24b1d01189d3f6dac5c0"
+      },
+      "mode": "phase_blend",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.7399837970733643,
+        0.7603216171264648
+      ]
+    },
+    {
+      "name": "Brick",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Brick_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Brick_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Brick_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Brick_V01\\Ground_Brick_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Brick_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Brick_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Brick_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Brick_V02\\Ground_Brick_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Brick_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Brick_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Brick_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Brick_V03\\Ground_Brick_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Brick_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Brick_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Brick_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Brick_V04\\Ground_Brick_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "brick_floor",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "b3a712987bf2771ca888982d7ed6642b7e2a2548b06978e5c682648902656ce9",
+        "rough": "6d0d932a3c357a3f24462c3713041f0ee5c96c9a2c2e509264a53399e9ff93cd",
+        "normal": "b90835667fea3fc123a30ff8dcb470e6e096cc9744f658302fbe43516f78fb80"
+      },
+      "mode": "structure_preserving",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.9931377172470093,
+        0.9938648343086243
+      ]
+    },
+    {
+      "name": "Soil",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Soil_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Soil_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Soil_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Soil_V01\\Ground_Soil_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Soil_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Soil_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Soil_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Soil_V02\\Ground_Soil_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Soil_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Soil_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Soil_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Soil_V03\\Ground_Soil_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Soil_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Soil_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Soil_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Soil_V04\\Ground_Soil_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "dry_ground_rocks",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "96f61f31e8f4923674876948581d1f53103ae178d1707689417375bdd30116c3",
+        "rough": "e7405233c5f8da5fdf9a1d5b13210a5c512905e6a583de9b2c980964a390bcf2",
+        "normal": "c62c9286a75380701b8519c4b085c9b7cf6e4bdc9a0cbccd81dc0bdaba1c46ce"
+      },
+      "mode": "phase_blend",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.8088095784187317,
+        0.8229800462722778
+      ]
+    },
+    {
+      "name": "Cobblestone",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Cobblestone_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Cobblestone_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Cobblestone_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Cobblestone_V01\\Ground_Cobblestone_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Cobblestone_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Cobblestone_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Cobblestone_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Cobblestone_V02\\Ground_Cobblestone_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Cobblestone_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Cobblestone_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Cobblestone_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Cobblestone_V03\\Ground_Cobblestone_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Cobblestone_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Cobblestone_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Cobblestone_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Cobblestone_V04\\Ground_Cobblestone_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "cobblestone_01",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "b44080c119001720534b25558cf9d46482caea3979b1244bacb1f8eee565d0fe",
+        "rough": "b68cdfe4cf33f70f25f3e0292da31e023db05645bdbdbb0f6e32b3d2d9542172",
+        "normal": "282a84fb5da3753d2cc2cadb7f8c2e2bd4364f01862372c77e2cce2acfcf59d3"
+      },
+      "mode": "structure_preserving",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.9937834143638611,
+        0.9944310188293457
+      ]
+    },
+    {
+      "name": "Sand",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Sand_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Sand_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Sand_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Sand_V01\\Ground_Sand_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Sand_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Sand_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Sand_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Sand_V02\\Ground_Sand_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Sand_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Sand_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Sand_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Sand_V03\\Ground_Sand_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Sand_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Sand_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Sand_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Sand_V04\\Ground_Sand_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "sandy_gravel",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "357a5d4ac591a86706ef58bce6eaa9277572466eea06f9a9c5a11408131ab4df",
+        "rough": "281fb9e16bc9aad84a061d522ce5a27b04f6b8f3af184c2bdc2126808244c98b",
+        "normal": "81f7b58e780e8493a5d237844a138aeff67c9fd868ff110a305c209d3c97db74"
+      },
+      "mode": "phase_blend",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.7373952269554138,
+        0.757753849029541
+      ]
+    },
+    {
+      "name": "Mud",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Mud_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Mud_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Mud_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Mud_V01\\Ground_Mud_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Mud_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Mud_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Mud_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Mud_V02\\Ground_Mud_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Mud_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Mud_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Mud_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Mud_V03\\Ground_Mud_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Mud_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Mud_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Mud_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Mud_V04\\Ground_Mud_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "muddy_tracks",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "c10ad6fc228cb4622f41da00d87ba0fe90dbfff7d997fa38f449b96c3ea3b88d",
+        "rough": "827d48a545a0a2cc7d3b0ff80db1aac341613de89275b37042968317e38d293f",
+        "normal": "48ce1cf8b5717197e995b8dc4c6fb8da978992eb28862c5e71734e522f54d86c"
+      },
+      "mode": "phase_blend",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.9563671350479126,
+        0.9595693349838257
+      ]
+    },
+    {
+      "name": "Sidewalk",
+      "status": "passed",
+      "variants": [
+        {
+          "name": "Ground_Sidewalk_V01",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Sidewalk_V01.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Sidewalk_V01.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Sidewalk_V01\\Ground_Sidewalk_V01.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Sidewalk_V02",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Sidewalk_V02.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Sidewalk_V02.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Sidewalk_V02\\Ground_Sidewalk_V02.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Sidewalk_V03",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Sidewalk_V03.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Sidewalk_V03.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Sidewalk_V03\\Ground_Sidewalk_V03.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        },
+        {
+          "name": "Ground_Sidewalk_V04",
+          "edge_max_u8": {
+            "base": 0,
+            "rough": 0,
+            "normal": 0
+          },
+          "blend": "D:\\GroundTask2_Final\\Blender\\Ground_Sidewalk_V04.blend",
+          "glb": "D:\\GroundTask2_Final\\GLB\\Ground_Sidewalk_V04.glb",
+          "glb_check": {
+            "vertices": 4,
+            "triangles": 2,
+            "embedded_images": 3,
+            "tangents": true,
+            "dimensions_m": [
+              2,
+              2,
+              0
+            ]
+          },
+          "gltf": "D:\\GroundTask2_Final\\GLTF\\Ground_Sidewalk_V04\\Ground_Sidewalk_V04.gltf",
+          "gltf_check": {
+            "external_images": 3,
+            "external_buffers": 1
+          },
+          "status": "passed"
+        }
+      ],
+      "source": "patterned_concrete_pavers",
+      "source_recovery": "manifest_cache",
+      "source_sha256": {
+        "base": "715c9a6dae211eab4aa799fefffcafd8361943e0d7a9b79936423b495737e69f",
+        "rough": "d160e43d20310c77594132f2947345c900fa25b8dcbd8c213cd93ad39297b4b0",
+        "normal": "f2a3b537a06f5d8e54786ed066b273c16c09a512d46d5865f2ef75202be8af30"
+      },
+      "mode": "structure_preserving",
+      "grid_layout_1_based": [
+        [
+          4,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          3,
+          1,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3
+        ]
+      ],
+      "repeat_correlation_original_xy": [
+        1.0,
+        1.0
+      ],
+      "repeat_correlation_variants_xy": [
+        0.9757633209228516,
+        0.9783248901367188
+      ]
+    }
+  ],
+  "status": "passed",
+  "limitations": [
+    "Finite variant set; identical copies repeat.",
+    "Structured materials retain original joint geometry; macro variation only.",
+    "Exact pixel boundaries are not a guarantee of mipmapped engine appearance.",
+    "Vosstrex import and visual realism require review."
+  ]
+}
